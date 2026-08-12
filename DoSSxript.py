@@ -9,7 +9,7 @@ from collections import Counter
 # No external packages required
 # ==========================================
 
-URL = "reclora-net.recgoblingu.workers.dev/"
+URL = "https://Placeholder/"
 
 TOTAL_REQUESTS = 100000
 CONCURRENCY = 200
